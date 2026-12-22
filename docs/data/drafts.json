@@ -1597,25 +1597,5 @@
     "created_at": "2026-11-23T01:16:10Z",
     "updated_at": "2026-11-23T01:16:45Z",
     "download_url": "https://raw.githubusercontent.com/cdli-nlschools/RichTasks/main/index.html"
-  },
-  {
-    "name": "chem-3202-demo-videos",
-    "description": "Chemistry 3202 demonstration videos with practice sets. Standalone page, not part of the CDLI apps list.",
-    "category": "Interactive",
-    "courses": [],
-    "status": "draft",
-    "url": "https://cdli-nlschools.github.io/chem-3202-demo-videos/",
-    "repo": "https://github.com/CDLI-NLSchools/chem-3202-demo-videos",
-    "tags": [
-      "draft"
-    ],
-    "creator": {
-      "login": "jasoncounsel",
-      "avatar_url": "https://avatars.githubusercontent.com/u/333485920?v=4",
-      "url": "https://github.com/jasoncounsel"
-    },
-    "created_at": "2026-12-18T18:31:10Z",
-    "updated_at": "2026-12-18T18:31:24Z",
-    "download_url": "https://raw.githubusercontent.com/cdli-nlschools/chem-3202-demo-videos/main/index.html"
   }
 ]
